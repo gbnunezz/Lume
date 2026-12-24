@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Lume.API/Lume.API.csproj" />
+    <Project Path="src/Lume.Application/Lume.Application.csproj" />
+    <Project Path="src/Lume.Communication/Lume.Communication.csproj" />
+    <Project Path="src/Lume.Domain/Lume.Domain.csproj" />
+    <Project Path="src/Lume.Exception/Lume.Exception.csproj" />
+    <Project Path="src/Lume.Infrastructure/Lume.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CommonTestUtilities/CommonTestUtilities.csproj" Id="a2af272f-06d4-42cd-ae39-31fbbea567b1" />
+    <Project Path="tests/ValidatorTest/ValidatorTest.csproj" Id="682f5adf-4ae3-4f5b-ad62-efe47c0dec3a" />
+  </Folder>
+</Solution>

@@ -1,0 +1,11 @@
+@Lume.API_HostAddress = http://localhost:5072
+
+GET {{Lume.API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Lume.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

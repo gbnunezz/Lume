@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Lume.Communication\Lume.Communication.csproj" />
+    <ProjectReference Include="..\Lume.Domain\Lume.Domain.csproj" />
+    <ProjectReference Include="..\Lume.Exception\Lume.Exception.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="CommonServices\Mapper\" />
+    <Folder Include="UseCase\Businesses\Create\" />
+    <Folder Include="UseCase\Businesses\Delete\" />
+    <Folder Include="UseCase\Businesses\Read\" />
+    <Folder Include="UseCase\Businesses\Update\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="12.2.0" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

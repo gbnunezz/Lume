@@ -1,0 +1,36 @@
+﻿namespace Lume.Domain.Enum;
+
+public enum Sector
+{
+    Padaria = 1,
+    Cafeteria = 2,
+    Restaurante = 3,
+    Lanchonete = 4,
+    Acougue = 5,
+    DistribuidoraDeBebidas = 6,
+    Mercadinho = 7,
+    Supermercado = 8,
+    Conveniencia = 9,
+    Farmacia = 10,
+    PetShop = 11,
+    Floricultura = 12,
+    LojaDeRoupas = 13,
+    LojaDeCalcados = 14,
+    Livraria = 15,
+    LojaDeEletronicos = 16,
+    LojaDeMoveis = 17,
+    MateriaisDeConstrucao = 18,
+    SalaoDeBeleza = 19,
+    Barbearia = 20,
+    Academia = 21,
+    Otica = 22,
+    OficinaMecanica = 23,
+    LavaJato = 24,
+    Lavanderia = 25,
+    Chaveiro = 26,
+    Marcenaria = 27,
+    Metalurgica = 28,
+    IndustriaAlimenticia = 29,
+    Grafica = 30,
+    Outro = 31
+}
